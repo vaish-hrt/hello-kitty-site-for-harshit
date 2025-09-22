@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Kitty Notes 💖</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<main class="wrap">
+<h1>Little notes for you 💖</h1>
+<p class="subtitle">Tap any card to reveal a message — each card has a kitty hanging on it 💕</p>
+
+<div class="music-row">
+<button id="musicBtn" class="btn">🎵 Play/Pause music</button>
+<button id="openSpecial" class="btn" style="background:#ff8ccf;">Open my special note</button>
+</div>
+
+<section class="cards">
+<!-- each card uses data-name so script will find correct image file automatically -->
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img data-name="img2" class="kitty" alt="">
+<h3 class="front-title">READ ME 💗</h3>
+</div>
+<div class="card-back">
+<div class="hanging"><img data-name="img2" class="hang-kitty" alt=""></div>
+<p class="back-text">I will always be there for you, Harshit — whenever you need me, I will always be by your side. 🫂🤍</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img data-name="img3" class="kitty" alt="">
+<h3 class="front-title">READ ME 💗</h3>
+</div>
+<div class="card-back">
+<div class="hanging"><img data-name="img3" class="hang-kitty" alt=""></div>
+<p class="back-text">You don’t have to take stress, okay? I am there — share it with me, you’re not alone. You will always have me. 🫶🏻</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img data-name="img4" class="kitty" alt="">
+<h3 class="front-title">READ ME 💗</h3>
+</div>
+<div class="card-back">
+<div class="hanging"><img data-name="img4" class="hang-kitty" alt=""></div>
+<p class="back-text">You don’t have to always pretend to be strong. Sometimes all you need is to share it with someone. 🤲🏻</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img data-name="img5" class="kitty" alt="">
+<h3 class="front-title">READ ME 💗</h3>
+</div>
+<div class="card-back">
+<div class="hanging"><img data-name="img5" class="hang-kitty" alt=""></div>
+<p class="back-text">You are so sweet, kind and such a good person. I know you will make your parents feel proud. ✨</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img data-name="img6" class="kitty" alt="">
+<h3 class="front-title">READ ME 💗</h3>
+</div>
+<div class="card-back">
+<div class="hanging"><img data-name="img6" class="hang-kitty" alt=""></div>
+<p class="back-text">When everything feels heavy, come to me hm? Call me, talk to me — even if it’s 3 AM I will still be there for you ❤️‍🩹, no doubts.</p>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="card-inner">
+<div class="card-front">
+<img data-name="img7" class="kitty" alt="">
+<h3 class="front-title">READ ME 💗</h3>
+</div>
+<div class="card-back">
+<div class="hanging"><img data-name="img7" class="hang-kitty" alt=""></div>
+<p class="back-text">You are brave and smart. You will do amazing things in your life. Just be happy okay? 🌷</p>
+</div>
+</div>
+</div>
+
+</section>
+</main>
+
+<!-- audio element (script will set src to music.mp3 if present) -->
+<audio id="bg" loop preload="none"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

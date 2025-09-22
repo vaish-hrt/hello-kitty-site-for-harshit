@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Hello Kitty Intro 💌</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- modal -->
+<div id="musicModal" class="overlay modal" aria-hidden="false">
+<div class="modal-card">
+<div class="music-ico">🎵</div>
+<h2>Would you like some gentle music to accompany this moment?</h2>
+<p class="muted">Let soft melodies embrace your heart 💕</p>
+<button id="letsPlay" class="btn primary">▶️ Let's Play</button>
+</div>
+</div>
+
+<!-- intro (hidden until modal closed) -->
+<main id="intro" class="wrap" style="display:none;">
+<div class="intro-bg">
+<!-- data-name used by script to find correct file (img1.* etc) -->
+<img data-name="img1" class="intro-kitty" alt="intro kitty">
+<h1>Hieee cutie, I know everything feels heavy right now.</h1>
+<p class="intro-text">You’re in a tough phase, but no worries — here’s a lil piece of my heart for you 🧸💌</p>
+<div style="display:flex;gap:12px;justify-content:center">
+<button id="continueBtn" class="btn">Continue</button>
+</div>
+</div>
+</main>
+
+<!-- audio element (source file must be named music.mp3 in same folder) -->
+<audio id="bg" loop preload="none"></audio>
+
+<script src="script.js"></script>
+<script>
+// handle modal button -> show intro and start music
+document.addEventListener('DOMContentLoaded', function(){
+const lets = document.getElementById('letsPlay');
+const modal = document.getElementById('musicModal');
+const intro = document.getElementById('intro');
+const cont = document.getElementById('continueBtn');
+const audio = document.getElementById('bg');
+
+// load audio source if it exists (script.js will fill src if file present)
+// play on user click
+lets.addEventListener('click', async () => {
+modal.style.display = 'none';
+intro.style.display = 'block';
+// try to play (allowed because of user click)
+try { await audio.play(); } catch(e){ /* blocked or missing file; ignore */ }
+});
+
+cont.addEventListener('click', () => {
+// navigate to main page
+window.location.href = 'main.html';
+});
+});
+</script>
+</body>
+</html>

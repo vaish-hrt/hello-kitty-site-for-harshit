@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Special Note 💌</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<main class="wrap">
+<h1>Special little note for you 💝</h1>
+
+<div class="special-card">
+<img data-name="special" class="intro-kitty" alt="special kitty">
+<p class="back-text">You don’t need to worry about anything my plushie🤭💕 just be happy and smile more.</p>
+<p style="color:#6b2b56;font-size:15px;">&lt;3 hugs from Vaish :P</p>
+<div style="margin-top:12px;">
+<button id="backToMain" class="btn">Back to notes</button>
+</div>
+</div>
+</main>
+
+<audio id="bg" loop preload="none"></audio>
+
+<script src="script.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+const back = document.getElementById('backToMain');
+if(back) back.addEventListener('click', ()=> window.location.href = 'main.html');
+});
+</script>
+</body>
+</html>
